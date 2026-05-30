@@ -1,0 +1,290 @@
+.container {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+.backLink {
+  display: inline-block;
+  color: var(--text-muted);
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.backLink:hover {
+  color: var(--primary-color);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  animation: slideUpFade 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ticketHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.description {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  white-space: pre-wrap;
+  margin-bottom: 2rem;
+}
+
+.meta {
+  display: flex;
+  gap: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: var(--text-main);
+}
+
+.commentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.comment {
+  background: #f9fafb;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--border-color);
+}
+
+.myComment {
+  background: #f3f4fd;
+  border-left-color: var(--primary-color);
+}
+
+.commentHeader {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.commentRole {
+  background: #e5e7eb;
+  padding: 0.1rem 0.5rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.commentDate {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin-left: auto;
+}
+
+.commentBody {
+  color: var(--text-main);
+  white-space: pre-wrap;
+}
+
+.commentForm {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.commentForm textarea {
+  width: 100%;
+  min-height: 100px;
+}
+
+.statusCurrent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.statusActions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.actionBtn, .actionBtnResolved, .actionBtnClosed {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.actionBtn {
+  background: #f3f4f6;
+  color: var(--text-main);
+}
+.actionBtn:hover {
+  background: #e5e7eb;
+}
+
+.actionBtnResolved {
+  background: #dcfce7;
+  color: #15803d;
+}
+.actionBtnResolved:hover {
+  background: #bbf7d0;
+}
+
+.actionBtnClosed {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+.actionBtnClosed:hover {
+  background: #fecaca;
+}
+
+.ratingStars {
+  font-size: 1.5rem;
+  color: #fbbf24;
+  letter-spacing: 2px;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  font-size: 1.2rem;
+  color: var(--text-muted);
+}
+
+/* Assign Section */
+.assignSection {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.assignSelect {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  background-color: white;
+}
+
+/* Attachment Section */
+.attachmentSection {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+}
+
+.attachmentList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.attachmentItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: #f9fafb;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-color);
+  font-size: 0.9rem;
+}
+
+.attachmentInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.attachmentInfo svg {
+  width: 18px;
+  height: 18px;
+  color: var(--text-muted);
+}
+
+.downloadLink {
+  color: var(--primary-color);
+  font-weight: 600;
+  cursor: pointer;
+}
+.downloadLink:hover {
+  text-decoration: underline;
+}
+
+.fileUploadForm {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.fileInput {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border: 1px dashed var(--border-color);
+  background: #fafafa;
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  flex: 1;
+}
+
+.uploadBtn {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.uploadBtn:hover {
+  background: var(--primary-hover);
+}
+
+.uploadBtn:disabled {
+  background: var(--text-muted);
+  cursor: not-allowed;
+}
+
